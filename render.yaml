@@ -1,0 +1,14 @@
+# Render Blueprint — plano gratuito.
+# A senha da família NÃO vai aqui: configure FAMILY_TOKEN no painel do Render
+# (Environment > Environment Variables) depois de criar o serviço.
+services:
+  - type: web
+    name: familia-no-mapa
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /health
+    envVars:
+      - key: FAMILY_TOKEN
+        sync: false

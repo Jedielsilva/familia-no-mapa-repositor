@@ -1,0 +1,1 @@
+{"description":"Servidor privado de sincronização do app Família no Mapa (sem dependências).","engines":{"node":">=18"},"license":"UNLICENSED","main":"server.js","name":"familia-no-mapa-servidor","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
